@@ -29,21 +29,34 @@ Desenvolvedor Java focado em sistemas robustos e pesquisador na área de Ciênci
 
 ### 📈 Atividade no GitHub
 <div align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./dist/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="./dist/github-contribution-grid-snake.svg"
-    />
-    <img
-      alt="github contribution grid snake animation"
-      src="./dist/github-contribution-grid-snake.svg"
-    />
-  </picture>
+  <table>
+    <tr>
+      <td align="center">
+        <img src="./dist/github-metrics.svg" alt="Metrics" width="60%" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <picture>
+          <source
+            media="(prefers-color-scheme: dark)"
+            srcset="./dist/github-contribution-grid-snake-dark.svg"
+          />
+          <source
+            media="(prefers-color-scheme: light)"
+            srcset="./dist/github-contribution-grid-snake.svg"
+          />
+          <img
+            alt="github contribution grid snake animation"
+            src="./dist/github-contribution-grid-snake.svg"
+            width="100%"
+          />
+        </picture>
+      </td>
+    </tr>
+  </table>
 </div>
+
 
 ---
 
