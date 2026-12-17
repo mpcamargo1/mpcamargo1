@@ -1,0 +1,34 @@
+name: GitHub Metrics
+
+on:
+  schedule: # 18:30 UTC (espaçado dos outros workflows)
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: dist/github-metrics.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: header, activity, community, repositories, metadata
+          config_timezone: America/Sao_Paulo
+          config_background: transparent
+
+          # Plugin de linguagens mais usadas
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_analysis_timeout: 15
+          plugin_languages_limit: 6
+
+          # Plugin de hábitos (horários/dias que você mais coda)
+          plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+
