@@ -18,7 +18,6 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           base: header, activity, community, repositories, metadata
           config_timezone: America/Sao_Paulo
-          config_background: transparent
 
           # Plugin de linguagens mais usadas
           plugin_languages: yes
@@ -28,7 +27,7 @@ jobs:
 
           # Plugin de hábitos (horários/dias que você mais coda)
           plugin_habits: yes
-          plugin_habits_from: 200
+          plugin_habits_from: 90
           plugin_habits_facts: yes
           plugin_habits_charts: yes
 
