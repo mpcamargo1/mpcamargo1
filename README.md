@@ -27,9 +27,22 @@ Desenvolvedor Java focado em sistemas robustos e pesquisador na área de Ciênci
 
 ---
 
-### 📊 Estatísticas
+### 📈 Atividade no GitHub
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Graph" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="./dist/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="./dist/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="github contribution grid snake animation"
+      src="./dist/github-contribution-grid-snake.svg"
+    />
+  </picture>
 </div>
 
 ---
